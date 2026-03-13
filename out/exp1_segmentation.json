@@ -1,0 +1,19 @@
+{
+  "mode": "seg",
+  "config": {
+    "threads": 4,
+    "ops_per_thread": 10000,
+    "workload": "uniform",
+    "seed": 100,
+    "unsafe": false,
+    "segments": 4,
+    "fault_rate": 30
+  },
+  "metrics": {
+    "translations_ok": 27937,
+    "segfaults": 12063,
+    "avg_translation_time_ns": 24.95,
+    "throughput_ops_sec": 16647965.45
+  },
+  "runtime_sec": 0.002
+}

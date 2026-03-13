@@ -1,0 +1,26 @@
+{
+  "mode": "page",
+  "config": {
+    "threads": 8,
+    "ops_per_thread": 10000,
+    "workload": "uniform",
+    "seed": 300,
+    "unsafe": false,
+    "pages": 64,
+    "frames": 8,
+    "page_size": 4096,
+    "tlb_size": 16,
+    "tlb_policy": "fifo",
+    "evict_policy": "fifo"
+  },
+  "metrics": {
+    "tlb_hits": 19898,
+    "tlb_misses": 60102,
+    "hit_rate": 0.2487,
+    "page_faults": 512,
+    "evictions": 504,
+    "avg_translation_time_ns": 24694.98,
+    "throughput_ops_sec": 308154.04
+  },
+  "runtime_sec": 0.260
+}
